@@ -1,0 +1,11 @@
+package com.example.demo.repo;
+
+
+import com.example.demo.entity.ParaMS;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface ParaRepo extends JpaRepository<ParaMS,Long>, JpaSpecificationExecutor<ParaMS> {
+}
